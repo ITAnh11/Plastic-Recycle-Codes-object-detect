@@ -27,7 +27,7 @@ def main():
     # Lưu ý: results sẽ chứa thông tin về đường dẫn lưu kết quả mặc định của YOLO
     results = model.train(
         data="Plastic Recycling Code.v2i.yolov8/data.yaml",
-        epochs=64,
+        epochs=100,
         imgsz=640,
         project="runs",  # Thư mục gốc chứa các lần chạy
         name=os.path.basename(output_folder),  # Tên folder con do YOLO tự sinh
